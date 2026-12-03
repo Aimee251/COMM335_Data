@@ -7,7 +7,7 @@ import requests
 
 # Configuration
 INPUT = Path("spotify_tracks_2019_release_eligible.csv")
-OUTPUT = Path("spotify_tracks_enriched.csv")
+OUTPUT = INPUT
 
 ENDPOINT = "https://open.spotify.com/oembed"
 LIMIT = 100

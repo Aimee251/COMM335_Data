@@ -10,7 +10,7 @@ INPUT = Path("spotify_tracks_2019_release_eligible.csv")
 OUTPUT = INPUT
 
 ENDPOINT = "https://open.spotify.com/oembed"
-LIMIT = 100
+LIMIT = 27730
 DELAY = 1.0
 MAX_RETRIES = 3
 
